@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived — no longer maintained.** To verify Phala's confidential AI services, see the
+> [private-ai-gateway docs](https://github.com/Dstack-TEE/private-ai-gateway/blob/main/docs/README.md):
+> start with the [ACI quickstart](https://github.com/Dstack-TEE/private-ai-gateway/blob/main/docs/quickstart.md),
+> which verifies a live deployment with the Private AI Proxy (`pap`) client.
+
 # Confidential Service Verifier Python SDK
 
 A pure Python SDK for fetching and verifying TEE (Trusted Execution Environment) hardware attestation reports from various providers like Tinfoil, Redpill, and Near AI. Supports both Intel TDX and Nvidia CC (Confidential Computing) GPU attestation.
